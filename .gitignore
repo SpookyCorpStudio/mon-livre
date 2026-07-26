@@ -1,0 +1,92 @@
+﻿# ============================================
+# Secrets / credentials  -- NE JAMAIS COMMITER
+# ============================================
+.env
+.env.*
+!.env.example
+!.env.sample
+config.env
+!config.env.example
+.mcp.json
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+token.json
+service-account*.json
+client_secret*.json
+
+# ============================================
+# Dependances
+# ============================================
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pnp/
+.pnp.js
+vendor/
+.pdm-build/
+*.egg-info/
+
+# ============================================
+# Builds / artefacts
+# ============================================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.turbo/
+.cache/
+.parcel-cache/
+coverage/
+.godot/
+*.import
+
+# ============================================
+# Binaires et medias lourds (>100 Mo bloques par GitHub)
+# ============================================
+*.exe
+*.dll
+*.so
+*.dylib
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.iso
+
+# ============================================
+# OS / editeurs / logs
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+logs/
+.idea/
+*.swp
+*.tmp
+Temp/
+temp/
+tmp/
+
+
+# Reglages locaux Claude Code (peuvent contenir des secrets)
+.claude/settings.local.json
+
